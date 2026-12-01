@@ -1,0 +1,11 @@
+run,successful_presents,raw_clock_presents,swapchains,unpaired,events_lost,buffers_lost
+Accepted,20935,20935,1,0,0,0
+Clean,11041,11041,1,0,0,0
+Off1,12551,12551,1,0,0,0
+On1,30479,30479,1,0,0,0
+Off2,20044,20044,1,0,0,0
+FocusOff1,11817,11817,1,0,0,0
+On2,28310,28310,1,0,0,0
+TargetOn,12710,12710,1,0,0,0
+TargetOff,17203,17203,1,0,0,0
+TargetLate,15920,15920,1,0,0,0
